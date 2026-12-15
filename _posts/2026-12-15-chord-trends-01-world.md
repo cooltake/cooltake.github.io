@@ -8,6 +8,8 @@ image: /assets/images/thumb-chord-trends-01.jpg
 description: "王道進行は本当に日本だけのものか？公開されているコード譜データ約13万曲を地域と年代で集計。日本の王道進行は欧米の約7倍、欧米では「Ⅰ-Ⅴ-Ⅵm-Ⅳ」が40年で4倍に増加、韓国は欧米型。専門家の採譜データでの検証結果と、データの限界もあわせて解説。"
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・会場の写真ではありません。</p>
+
 ## この記事の結論
 
 コード譜の公開データを地域と年代で数えると、次の4つがはっきり見えた。
@@ -74,6 +76,11 @@ Chordonomicon のうち、年代と地域がわかる曲を集計した。
 
 日本の王道進行は、2000年代の15.0%から2010年代の18.3%、2020年代の19.9%へと増え続けている。**5曲に1曲**が、どこかで王道進行を使っている計算になる。
 
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/chord-trends-01-img1.jpg" alt="夜の東京を見下ろす自宅スタジオで電子ピアノに向かって作曲する手元（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
+
 欧米では同じ進行が2〜3%で、50年間ほとんど変わっていない。「王道進行はJ-POPらしさの正体」とよく言われるが、データでもはっきり裏付けられた。
 
 日本の特徴は王道進行だけではない。
@@ -89,6 +96,11 @@ Chordonomicon のうち、年代と地域がわかる曲を集計した。
 ## 欧米: 「Ⅰ-Ⅴ-Ⅵm-Ⅳ」の40年
 
 欧米で目立って増えたのは**Ⅰ-Ⅴ-Ⅵm-Ⅳ（C-G-Am-F）**だ。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/chord-trends-01-img2.jpg" alt="欧米のアリーナ公演でギターを弾くシンガーとスマートフォンのライトを掲げる観客（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 | 年代 | 70年代 | 80年代 | 90年代 | 2000年代 | 2010年代 | 2020年代 |
 |---|---|---|---|---|---|---|
@@ -110,6 +122,11 @@ Chordonomicon のうち、年代と地域がわかる曲を集計した。
 ## 韓国: K-POPは欧米型
 
 韓国のK-POPなどは、日本より欧米に近い。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/chord-trends-01-img3.jpg" alt="鏡張りのダンス練習室でフォーメーションを確認するK-POPの練習生（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 - **Ⅰ-Ⅴ-Ⅵm-Ⅳは約15%**で、欧米の2010年代とほぼ同じ
 - **王道進行は2000年代の8.1%から2020年代の3.2%へ減少**し、欧米の水準に近づいている
